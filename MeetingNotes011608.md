@@ -1,6 +1,6 @@
+# TLC Meeting January 16, 2008
 
- The TLC met by teleconference on January 16, 2008 at 1:30 PM EST. 
-
+The TLC met by teleconference on January 16, 2008 at 1:30 PM EST. 
 
 ## Agenda
 
@@ -19,7 +19,6 @@
 7. Linux binary happenings
 
 8. Should `perms.txt` be visibile?
-
 
 ## Notes
 

@@ -1,90 +1,89 @@
+## Removing *include* directory
 
- Presently many of the COIN projects has an _include_ for header files.
-The _include_ directory is contained in the directory that contains the *.[c,cpp] files.  As part of the move to subversion is has been suggested that the _include_ directory be removed and the header files be moved to the directory that contains the *.[c,cpp] files.  There is some concern that a change like this might impact COIN users in ways that the TLC may not imagine, so an email should be posted to COIN-discuss solicting input from the user community prior to making such a change.
+Presently many of the COIN projects has an *include* for header files.
+The *include* directory is contained in the directory that contains the *.[c,cpp] files.  As part of the move to subversion is has been suggested that the *include* directory be removed and the header files be moved to the directory that contains the *.[c,cpp] files.  There is some concern that a change like this might impact COIN users in ways that the TLC may not imagine, so an email should be posted to COIN-discuss solicting input from the user community prior to making such a change.
 
 Here is a draft of an email that might be posted to the COIN-discuss.
 
-----
+---
 
 The COIN TLC board is considering moving the header files in the include to the directory containing the *.[c,cpp] files and removing the include directory.  The affected directories are:
-  * COIN/Alps/include
-  * COIN/Bcp/include
-  * COIN/Cbc/include
-  * COIN/Cbc/include/Cbc/include
-  * COIN/Cbc/Test/include
-  * COIN/Cgl/include
-  * COIN/Clp/include
-  * COIN/Coin/include
-  * COIN/Examples/Abc/include
-  * COIN/Examples/BAC/include
-  * COIN/Examples/BranchAndCut/include
-  * COIN/Examples/Knap/include
-  * COIN/Examples/MaxCut/include
-  * COIN/Examples/Mkc/include
-  * COIN/Osi/include
-  * COIN/Osi/OsiCbc/include
-  * COIN/Osi/OsiClp/include
-  * COIN/Osi/OsiCpx/include
-  * COIN/Osi/OsiDylp/include
-  * COIN/Osi/OsiFmp/include
-  * COIN/Osi/OsiGlpk/include
-  * COIN/Osi/OsiMsk/include
-  * COIN/Osi/OsiOsl/include
-  * COIN/Osi/OsiSpx/include
-  * COIN/Osi/OsiSym/include
-  * COIN/Osi/OsiVol/include
-  * COIN/Osi/OsiXpr/include
-  * COIN/Smi/include
-  * COIN/SYMPHONY/Applications/CNRP/include
-  * COIN/SYMPHONY/Applications/MATCH/include
-  * COIN/SYMPHONY/Applications/MPP/include
-  * COIN/SYMPHONY/Applications/SPP/include
-  * COIN/SYMPHONY/Applications/SPP+CUTS/include
-  * COIN/SYMPHONY/Applications/USER/include
-  * COIN/SYMPHONY/Applications/VRP/include
-  * COIN/SYMPHONY/CNRP/include
-  * COIN/SYMPHONY/include
-  * COIN/SYMPHONY/MATCH/include
-  * COIN/SYMPHONY/MPP/include
-  * COIN/SYMPHONY/SPP/include
-  * COIN/SYMPHONY/SPP+CUTS/include
-  * COIN/SYMPHONY/Template/include
-  * COIN/SYMPHONY/Vrp/include
-  * COIN/Vol/include
-  * *Some of these directories shouldn't be in this list.  Which directories should be removed?*
+* COIN/Alps/include
+* COIN/Bcp/include
+* COIN/Cbc/include
+* COIN/Cbc/include/Cbc/include
+* COIN/Cbc/Test/include
+* COIN/Cgl/include
+* COIN/Clp/include
+* COIN/Coin/include
+* COIN/Examples/Abc/include
+* COIN/Examples/BAC/include
+* COIN/Examples/BranchAndCut/include
+* COIN/Examples/Knap/include
+* COIN/Examples/MaxCut/include
+* COIN/Examples/Mkc/include
+* COIN/Osi/include
+* COIN/Osi/OsiCbc/include
+* COIN/Osi/OsiClp/include
+* COIN/Osi/OsiCpx/include
+* COIN/Osi/OsiDylp/include
+* COIN/Osi/OsiFmp/include
+* COIN/Osi/OsiGlpk/include
+* COIN/Osi/OsiMsk/include
+* COIN/Osi/OsiOsl/include
+* COIN/Osi/OsiSpx/include
+* COIN/Osi/OsiSym/include
+* COIN/Osi/OsiVol/include
+* COIN/Osi/OsiXpr/include
+* COIN/Smi/include
+* COIN/SYMPHONY/Applications/CNRP/include
+* COIN/SYMPHONY/Applications/MATCH/include
+* COIN/SYMPHONY/Applications/MPP/include
+* COIN/SYMPHONY/Applications/SPP/include
+* COIN/SYMPHONY/Applications/SPP+CUTS/include
+* COIN/SYMPHONY/Applications/USER/include
+* COIN/SYMPHONY/Applications/VRP/include
+* COIN/SYMPHONY/CNRP/include
+* COIN/SYMPHONY/include
+* COIN/SYMPHONY/MATCH/include
+* COIN/SYMPHONY/MPP/include
+* COIN/SYMPHONY/SPP/include
+* COIN/SYMPHONY/SPP+CUTS/include
+* COIN/SYMPHONY/Template/include
+* COIN/SYMPHONY/Vrp/include
+* COIN/Vol/include
+* **Some of these directories shouldn't be in this list.  Which directories should be removed?**
 
 The advantages of removing the include directory are:
-  * Better positions COIN for using automake.
-  * Allows one to grep for symbols in fewer directories.
+* Better positions COIN for using automake.
+* Allows one to grep for symbols in fewer directories.
 
 The disadvantage are:
-  * makefiles and build processes will need to be updated.
-  * The COIN user community may have to make additional changes that the COIN TLC may not know about.
+* makefiles and build processes will need to be updated.
+* The COIN user community may have to make additional changes that the COIN TLC may not know about.
 
 
 If you would be adversely affected by such a change please post your concerns to COIN-discuss as a response to this email.
 
-----
-
+---
 
 ### Ted's Comments
 
 For my taste, getting rid of the include directory is moving a bit in the wrong direction. My preference would be to move everything out of the project root directories, which look pretty messy as it is, and go with something like the following standard directory structure in the project root:
- * include
- * bin
- * lib
- * src
- * doc 
- * web (project Web pages)
- * Makefile
- * README
- * LICENSE
- * AUTHORS
+* include
+* bin
+* lib
+* src
+* doc 
+* web (project Web pages)
+* Makefile
+* README
+* LICENSE
+* AUTHORS
 There might be other subdirectories too, such as
- * data
- * examples
+* data
+* examples
 and so on. Check out the structure of SYMPHONY, which is organized this way. It's pretty clean and easy to work with. 
-
 
 
 ### Kipp's Comments
@@ -97,17 +96,14 @@ I do think the goal should be to make the makefiles as platform/compiler indepde
 
 2.  I agree with Ted's comments above. Rather than all the include files and source files together have separate src and include directories. 
 
-
 ### Leo's Comments
 I also second Ted's structure. Personally, I find it less cluttered to have headers separate from source. But more importantly, I believe the separate include file is "more standard :P". I would suspect that automake can be adapted for that strucutre, since most of the projects that use automake have that structure.
 
 To address Kipp's point on cygwin x Msvc. I think we agree that ultimately the goal is to have a msvc-friendly build process that doesn't require cygwin, and if possible doesn't even require mingw. From my conversation with Laci I believe he volunteered to get the cygwin structure working, so that is how this temporary step got its start. Laci, would you like to comment?
 
 
-
 ### JP Comment
 I would prefer to have the *.c, *.cpp, *h, & *.hpp files in the src directory.
-
 
 ### Kipp Again
 
@@ -115,22 +111,19 @@ Since we are moving to a new system should we discuss and plan a new build syste
 
 http://projects.coin-or.org/CoinTLC/wiki/CoinBuildSystem
 
-
 ### Lou
 
 I agree with the principle of moving source out of the top level of a project. But to provide a bit of counterpoint, not all projects are best organised as a monolithic whole with the top level structure Ted suggests. Osi, for example, would not be improved by merging all the subsolvers with the core Osi code. In Cbc, the separation between core, test, and sample code is useful (to me, at least). Dylp maintains separate subtrees for the main solver, a utility library, and sample code.
 
-
 ### Leo
 
-Typical svn _repositories_ have a top-level structure holding a directory for each _project_. Within each project, there are three directories, _trunk_, _tags_, and _branches_, for specific subversion use. Following the structure ted suggested above, the list include, bin, ... , AUTHORS would go inside the _trunk_ directory. For details, see:
+Typical svn *repositories* have a top-level structure holding a directory for each *project*. Within each project, there are three directories, *trunk*, *tags*, and *branches*, for specific subversion use. Following the structure ted suggested above, the list include, bin, ... , AUTHORS would go inside the *trunk* directory. For details, see:
 
      http://svnbook.red-bean.com/nightly/en/svn.reposadmin.projects.html
 
 This would force some changes to Makefiles and installation procedures. It is possible to deviate from this structure, but I am hesitant to do so because it seems to be the prevalent way of organizing the repository. Does anyone have a strong reason to deviate from this structure?
 
 BTW, I haven't yet figured out how to make one project depend on another automatically. IOW, how to make a checkout of cbc automatically trigger a checkout of cgl. I assume this is easy to do and I just haven't run into yet. Does someone know? Also, the connection between svn and trac is not clear to me. Does someone know that too?
-
 
 
 ### Andreas
@@ -153,13 +146,13 @@ I have now a lot of experience with the GNU tools autoconf, automake, and since 
 
 Maybe I should briefly explain what those tools are:
 
-- _autoconf_ is a tool to generate very general /bin/sh scripts ("configure") that can perform certain tests (e.g., whether a particular header file is there, whether a library can be used), and it can be given argument, for example, to tell it where the header files for Cplex and the Cplex library are located.  (Everybody who as installed a GNU packages knows the configure script ;).  It can also be used to determine the name of the compiler, and to set compiler options.  In order to use autoconf, a project manager has to write an input file (configure.ac), which essentially contains macros (autoconf uses the preprocessor m4) that tell autoconf what tests are to be performed etc.  After a user then runs the generated configure script, the script will replace placeholds (`@`STRING`@`) in certain files with the values it determines (e.g., the compiler name and options).  Typically, an open source package working with configure does not provide the Makefiles directly, but it has Makefile.in files, which are then copied to Makefile and filled in with the values determined by configure.  The configure.ac file can also contain /bin/sh commands, and it is further possible to define new macros, so that one can have a repository of tests that are not already available from autoconf, and those can then be used very easily.
+- *autoconf* is a tool to generate very general /bin/sh scripts ("configure") that can perform certain tests (e.g., whether a particular header file is there, whether a library can be used), and it can be given argument, for example, to tell it where the header files for Cplex and the Cplex library are located.  (Everybody who as installed a GNU packages knows the configure script ;).  It can also be used to determine the name of the compiler, and to set compiler options.  In order to use autoconf, a project manager has to write an input file (configure.ac), which essentially contains macros (autoconf uses the preprocessor m4) that tell autoconf what tests are to be performed etc.  After a user then runs the generated configure script, the script will replace placeholds (@STRING@) in certain files with the values it determines (e.g., the compiler name and options).  Typically, an open source package working with configure does not provide the Makefiles directly, but it has Makefile.in files, which are then copied to Makefile and filled in with the values determined by configure.  The configure.ac file can also contain /bin/sh commands, and it is further possible to define new macros, so that one can have a repository of tests that are not already available from autoconf, and those can then be used very easily.
 
-- _automake_ is a tool to generate very powerful and portable makefiles (that work with any UNIX make).  A project leader writes input files (Makefile.am) which essentially list what has to be build (e.g., a library or a program), what the source files for the project are, and possible what further libraries or include directories etc are required to compile the code in a given directory.  It also works recursively.  Given an input Makefile.am, automake creates a Makefile.in that works with the configure script generated by autoconf.  This Makefile.in is very complicated, but a project developer or a user should never directly interfere with it.
+- *automake* is a tool to generate very powerful and portable makefiles (that work with any UNIX make).  A project leader writes input files (Makefile.am) which essentially list what has to be build (e.g., a library or a program), what the source files for the project are, and possible what further libraries or include directories etc are required to compile the code in a given directory.  It also works recursively.  Given an input Makefile.am, automake creates a Makefile.in that works with the configure script generated by autoconf.  This Makefile.in is very complicated, but a project developer or a user should never directly interfere with it.
 
 The makefiles (Makefile.in) generated by automake have targets like 'all' (to just compile the stuff), 'install' (to install programs and libraries in user accessible locations), 'clean' and 'distclean'.  Another nice feature of the autoconf/automake combination is that the project developer has the option to configure her/his local copy with --enable-maintainer-mode, which will automatically execute all the autotool commands necessary to incorporate changes to input files (configure.ac or Makefile.am).  Therefore, one rarely has to run the tools "by hand" - most things are taken care of automatically.  Further benefits are automatic dependency check (for header files, using whatever compiler is used, not necessary a GNU compiler), and VPATH compilation (i.e., you can compile the code in differnent directories than the source code; this is handy if you want an optimized version and a debug version of the code, or if you have a shared file system, where you keep only one copy of the source code, but can compile on different operating systems with different compilers...)
 
-- _libtool_ finally is another tool that generates a script (in combination with autoconf and automake), that handles the creation and management of libraries.  For example, it automatically compiles the code for static and shared libraries (which on some platforms is different, see the -fPIC flag for gcc), and uses the correct commands to create static libraries or shared objects/dlls on a large number of platforms (e.g., on MinGW it can create DLLs, on AIX it does the correct [complicated] thing to create a shared object).  I have recently integrated it into Ipopt, and I'm very happy with it.
+- *libtool* finally is another tool that generates a script (in combination with autoconf and automake), that handles the creation and management of libraries.  For example, it automatically compiles the code for static and shared libraries (which on some platforms is different, see the -fPIC flag for gcc), and uses the correct commands to create static libraries or shared objects/dlls on a large number of platforms (e.g., on MinGW it can create DLLs, on AIX it does the correct [complicated] thing to create a shared object).  I have recently integrated it into Ipopt, and I'm very happy with it.
 
 I think these are very powerful tools, and also Laci agrees with me that it would be great if we could use it for more COIN projects.  This would make the build process very portable (one doesn't need GNU make to compile the code, one can write test that automatically determine how the CPU time can be determined, a user doesn't have to edit a Makefile, it will work in most cases also on platforms that the project manager hasn't compiled the code on, it works also with Microsoft compilers on Cygwin...)
 
@@ -183,14 +176,12 @@ http://www.gnu.org/software/automake/manual/html_node/index.html   (for automake
 
 http://www.gnu.org/software/libtool/manual.html (for libtool)
 
-
 ### Laci & Andreas
 
 Suggestions after conferring with JJF: 
-  * It'd be a good idea to move to autotools, since they make life easier/cleaner and also work under CYGWIN/MINGW on Windows.
-  * Move to svn should happen at the same time as the switch to autoconf. The way to do it would be to create the SVN repository and simultaneosly maintain the CVS and SVN repos until the (unavoidable) problems with the SVN repo and the new build process are cleared out. Only bugfixes would go to CVS. This dual life would last a few weeks at the most. The proposed time for the switchover is right after MIP2006, that is starting 06/09/2006.
-  * To my severe disappointment and with apologies to Kipp and the others who spent lots of time debugging my new Makefiles, they would be abandoned :-(. However, this time Andreas would do all the build process conversion! :-) The previous section describes the new build process, RE-READ IT!
-
+* It'd be a good idea to move to autotools, since they make life easier/cleaner and also work under CYGWIN/MINGW on Windows.
+* Move to svn should happen at the same time as the switch to autoconf. The way to do it would be to create the SVN repository and simultaneosly maintain the CVS and SVN repos until the (unavoidable) problems with the SVN repo and the new build process are cleared out. Only bugfixes would go to CVS. This dual life would last a few weeks at the most. The proposed time for the switchover is right after MIP2006, that is starting 06/09/2006.
+* To my severe disappointment and with apologies to Kipp and the others who spent lots of time debugging my new Makefiles, they would be abandoned :-(. However, this time Andreas would do all the build process conversion! :-) The previous section describes the new build process, RE-READ IT!
 
 
 ### Andreas
@@ -242,33 +233,31 @@ This means we have almost the same structure as in the current CVS, and for a "m
 Beside an easier directory structure, this will also allow us to use the svn:externals, which would be defined for the main directory of a component (above for COIN-CBC).  The problem of unwanted recursions would not appear, because the component source subdirectories (Coin, Clp,...) would be defined as externals, and not their "main" directory.  This means we don't have to rely on scripts running svn for each component, and it would also work without scripts on Windows (which was JP's concern).
 
 
-
 ### Ted
 
 I'm not clear on exactly what's being proposed, but this is what I understand:
 
- * When checking out a project (let's call it the "primary project"), the resulting directory structure itself will be as illustrated above. The main difference between what we talked about at the last meeting and the above is that we will create an ubmrella directory, inside which the primary project and all dependent projects will exist at the same level. The net effect, as I understand it, is that the directory structure will be almost exactly what we have now, but only the relevant subdirectories will be checked out. In other words, checking out a primary project in svn will have the same results as checking out the project module from CVS.
+* When checking out a project (let's call it the "primary project"), the resulting directory structure itself will be as illustrated above. The main difference between what we talked about at the last meeting and the above is that we will create an ubmrella directory, inside which the primary project and all dependent projects will exist at the same level. The net effect, as I understand it, is that the directory structure will be almost exactly what we have now, but only the relevant subdirectories will be checked out. In other words, checking out a primary project in svn will have the same results as checking out the project module from CVS.
 
- * The way this will be accomplished is a little less clear to me. My guess is that we will create a "meta-project" correspondng to each primary project and that these "meta-projects" will mimic the modules we currently have in CVS. Each meta-project will be essentially an empty shell, except that it will depend, through svn:external declarations, on the stable version of the primary project itself and specified versions of any other dependent projects. In this way, we can create "modules" that will allow us to check out any particular subset of the current projects into a directory structure like we currently have. This could include a module that would check out the latest versions of all the projects (the aforementioned COIN-ALL) and would recreate exactly what we have now.
+* The way this will be accomplished is a little less clear to me. My guess is that we will create a "meta-project" correspondng to each primary project and that these "meta-projects" will mimic the modules we currently have in CVS. Each meta-project will be essentially an empty shell, except that it will depend, through svn:external declarations, on the stable version of the primary project itself and specified versions of any other dependent projects. In this way, we can create "modules" that will allow us to check out any particular subset of the current projects into a directory structure like we currently have. This could include a module that would check out the latest versions of all the projects (the aforementioned COIN-ALL) and would recreate exactly what we have now.
 
- * It will still be necessary to create a new umbrella directory for each primary project, containing the entire source tree for the spcified version of each dependent project. So we will still have duplication, but this presumably cannot be avoided and developers will still have the option to recreate the current setup if desired.
+* It will still be necessary to create a new umbrella directory for each primary project, containing the entire source tree for the spcified version of each dependent project. So we will still have duplication, but this presumably cannot be avoided and developers will still have the option to recreate the current setup if desired.
 
 Is my understanding of the current situation correct? I think I agree with this basic idea, but this still doesn;t absolve us of thinking about whether we should change the recommended "standard" directory structure while we're at it. I am still strongly in favor of suggesting a directory structure following something like what GNU uses, i.e., no files except for the README, AUTHOR, etc. in the project root directory, just subdirectories such as 
- * include
- * bin
- * lib
- * src
- * doc 
- * web (project Web pages)
- * Makefile
- * README
- * LICENSE
- * AUTHORS
+* include
+* bin
+* lib
+* src
+* doc 
+* web (project Web pages)
+* Makefile
+* README
+* LICENSE
+* AUTHORS
 There might be other subdirectories too, such as
- * data
- * examples
+* data
+* examples
 and so on. GNU also puts the config script in the root directory, which is fine. I just think we need to do some housecleaning. 
-
 
 ### Andreas
 
@@ -300,7 +289,6 @@ A user would check out Clp/trunk, and would obtain the subdirectories above, sin
 The reason I think the AUTHORS etc files should be in the *Src directories is that those files should be available for all subpackages.  I think the Tests and doc directories should also be available also for all subprojects, so I included them into the individual src directories.
 
 I don't think we should have an 'src' subdirectory, since it would not be clear what it has the sources of.  We could have trunk/src, which contains Clp and Coin subdirectories, but I think that adds an unnecessary level of directories, and since it would also include the doc and Test subdirectories, src is not an appropriate name.
-
 
 ### Ted
 
@@ -391,7 +379,6 @@ COIN-CBC ---> Coin (with sources including headers and a configure script and a 
 ```
 
 In other words, each subdirectory in COIN-CBC should be organized like a GNU-style project unto itself. I guess you are thinking of the entire thing as one big GNU-style project, but I'm not sure we can/should look at it that way. You're correct that by the GNU paradigm, bin/ and lib/ do not really belong in the project subdirectories, but as you say, they probably should not get "installed" in /usr/local/lib to avoid conflicts. Putting them at the COIN-CBC level is probably the best solution and duplicates what we currently have. The bottom line, though, is that I personally don't really like the idea of having the sources for each project in its root directory, at a higher level than the documentation, test sources, etc. It's much nicer to have the root directory of each project completely clean except for a few files. I'd also like to dispense with the current paradigm whereby compilation takes place in a directory called $ARCH-$OPT. I'd prefer a directory called "obj" with subdirectories if needed. What do other people think?
-
 
 ### Laci
 

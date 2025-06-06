@@ -1,29 +1,28 @@
+# TLC Meeting April 6, 2006
 
- The TLC met on 4/6/06 by teleconference. The meeting was called to order by the chair at 3:03 PM EST. 
-
+The TLC met on 4/6/06 by teleconference. The meeting was called to order by the chair at 3:03 PM EST. 
 
 ## Agenda
 
 1. Committee Reports
 
- * Committee on moving the repository to subversion (MoveToSubversion)
- * Submissions manager
+   * Committee on moving the repository to subversion (MoveToSubversion)
+   * Submissions manager
 
 2. Old Business
 
- * New build system
- * Project management
+   * New build system
+   * Project management
    * What should we do with the Examples directory
    * What should we do with MPS directory
- * Status of vetting of legacy projects 
- * Updates to project management guidelines
+   * Status of vetting of legacy projects 
+   * Updates to project management guidelines
 
 3. New Business
 
- * Graph algorithms
- * Next steps
- * Next meeting
-
+   * Graph algorithms
+   * Next steps
+   * Next meeting
 
 
 ## Notes

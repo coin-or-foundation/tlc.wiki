@@ -1,31 +1,30 @@
+# Binary Distribution Committee Working Notes
 
- Here is a running commentary on the process we used to arrive at the strawman proposal for the binary distribution project.
-
+Here is a running commentary on the process we used to arrive at the strawman proposal for the binary distribution project.
 
 # Ted's Additional Comments
 
- * Issues to be resolved
-   * What code versions should we use?
-     * "Stable"
-     * Current
-     * Both?
-   * How should the compilation be done?
-     * Peridically, by hand
-     * Automatically, by script
-   * What testing should be done before release?
-   * How often should we do releases?
-   * What platforms should be supported?
-   * Should we put binaries on SVN?
-   * What about installation scripts/wizards?
- * Suggestion: Manage the distribution of binaries just like any other project with an overall project manager and possibly sub-project managers for each architecture. 
-   * Trac page
-   * Documentation/READMEs
- * Goals
-   * Make it EASY
-   * Limit confusion/options
-   * Very good documentation
-   * Should work for the most inexperienced of users
-
+* Issues to be resolved
+  * What code versions should we use?
+    * "Stable"
+    * Current
+    * Both?
+  * How should the compilation be done?
+    * Peridically, by hand
+    * Automatically, by script
+  * What testing should be done before release?
+  * How often should we do releases?
+  * What platforms should be supported?
+  * Should we put binaries on SVN?
+  * What about installation scripts/wizards?
+* Suggestion: Manage the distribution of binaries just like any other project with an overall project manager and possibly sub-project managers for each architecture. 
+  * Trac page
+  * Documentation/READMEs
+* Goals
+  * Make it EASY
+  * Limit confusion/options
+  * Very good documentation
+  * Should work for the most inexperienced of users
 
 # Modified strawman suggestion:
 
@@ -48,7 +47,7 @@
         * smiLib.lib
         * ~~volLib.lib~~
       * bin
-        * ClpMain.exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
+        * [ClpMain](ClpMain).exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
    * msvc7 - Optimized Build with Microsoft Visual C++ Visual Studio .NET Version ?????
      * README
      * LICENSE
@@ -66,7 +65,7 @@
         * smiLib.lib
         * ~~volLib.lib~~
       * bin
-        * ClpMain.exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
+        * [ClpMain](ClpMain).exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
     * CYGWIN - Optimized cygwin build. 
       * README
       * LICENSE
@@ -84,7 +83,7 @@
         * ~~libOsiVol.a~~
         * ~~libVol.a~~
       * bin
-        * ClpMain.exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
+        * [ClpMain](ClpMain).exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
     * linux-i386-gcc3 - Optimized linux I386 gcc3 build.      
       * README
       * LICENSE
@@ -102,13 +101,13 @@
         * ~~libOsiVol.a~~
         * ~~libVol.a~~
       * bin
-        * ClpMain.exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
+        * [ClpMain](ClpMain).exe - this is the executable from building COIN\Clp\Test\ClpMain.cpp
 
 
 
-----
+---
 
-*Additional Suggestion:*
+**Additional Suggestion:**
 
 I still think it would be more clear for users to have under the Binary Distributions root a w32 directory and then the zip files for each VS and cygwin.  In other words:
 
@@ -119,78 +118,79 @@ I still think it would be more clear for users to have under the Binary Distribu
       * msvs7.zip
       * cygwin.zip
 
-*Ted's Additional Suggestions:*
+**Ted's Additional Suggestions:**
 
 I think we are confusing matters by trying to put this into an overall file structure. I think what we are talking about is a Web page with a bunch of zip files listed. A user would simply download the appropriate zip file for his or her platform. We can name the zip files appropriately to reflect the platform, i.e., 
 
- * coin-win32-msvc6.zip
- * coin-win32-msvc7.zip
- * coin-win32-cygwin.zip
- * coin-linux-i386-gcc3.zip
+* coin-win32-msvc6.zip
+* coin-win32-msvc7.zip
+* coin-win32-cygwin.zip
+* coin-linux-i386-gcc3.zip
 
-*JP's Additional Suggestions:*
+**JP's Additional Suggestions:**
 JP agrees with Ted's zip file names. 
-------End of JP's additional comments
+
+---
 
 In my experience, this sort of naming convention is pretty standard. Each zip file would then have identical file structure.
 
- * COIN/README
- * COIN/LICENSE
- * COIN/AUTHORS
- * COIN/include
- * COIN/lib
- * COIN/bin
+* COIN/README
+* COIN/LICENSE
+* COIN/AUTHORS
+* COIN/include
+* COIN/lib
+* COIN/bin
 
 I forget the standard files that are supposed to be included in every project (README, LICENSE, etc), but whatever they are, they should be reflected here. Is this a good simple answer?
 
-*JP's Response:*
+**JP's Response:**
 
 This unzipped file structure does not allow one to easily have more than one platform in the same file system
 I would suggest:
 
  *coin-win32-msvc6-YyMmmDd.zip contains:
-   * COIN/win32-msvs6/README
-   * COIN/win32-msvs6/LICENSE
-   * COIN/win32-msvs6/AUTHORS
-   * COIN/win32-msvs6/include
-   * COIN/win32-msvs6/lib
-   * COIN/win32-msvs6/bin
+* COIN/win32-msvs6/README
+* COIN/win32-msvs6/LICENSE
+* COIN/win32-msvs6/AUTHORS
+* COIN/win32-msvs6/include
+* COIN/win32-msvs6/lib
+* COIN/win32-msvs6/bin
 
  *coin-win32-msvc7-YyMmmDd.zip contains:
-   * COIN/win32-msvs7/README
-   * COIN/win32-msvs7/LICENSE
-   * COIN/win32-msvs7/AUTHORS
-   * COIN/win32-msvs7/include
-   * COIN/win32-msvs7/lib
-   * COIN/win32-msvs7/bin
+* COIN/win32-msvs7/README
+* COIN/win32-msvs7/LICENSE
+* COIN/win32-msvs7/AUTHORS
+* COIN/win32-msvs7/include
+* COIN/win32-msvs7/lib
+* COIN/win32-msvs7/bin
 
  *coin-win32-cygwin-YyMmmDd.zip contains:
-   * COIN/cygwin/README
-   * COIN/cygwin/LICENSE
-   * COIN/cygwin/AUTHORS
-   * COIN/cygwin/include
-   * COIN/cygwin/lib
-   * COIN/cygwin/bin
+* COIN/cygwin/README
+* COIN/cygwin/LICENSE
+* COIN/cygwin/AUTHORS
+* COIN/cygwin/include
+* COIN/cygwin/lib
+* COIN/cygwin/bin
 
  *coin-linux-i386-gcc3-YyMmmDd.zip contains:
-   * COIN/linux-i386-gcc3/README
-   * COIN/linux-i386-gcc3/LICENSE
-   * COIN/linux-i386-gcc3/AUTHORS
-   * COIN/linux-i386-gcc3/include
-   * COIN/linux-i386-gcc3/lib
-   * COIN/linux-i386-gcc3/bin
+* COIN/linux-i386-gcc3/README
+* COIN/linux-i386-gcc3/LICENSE
+* COIN/linux-i386-gcc3/AUTHORS
+* COIN/linux-i386-gcc3/include
+* COIN/linux-i386-gcc3/lib
+* COIN/linux-i386-gcc3/bin
 
 With networked file systems and on windows one is likely to easily want more than one set of COIN binaries in the same file system.
 
 The zip file contains an indication of the version of coin that it contains.  (Since we don't have versions, it is the date of extraction from the repository.
----- end of JP's response
+
+---
 
 
 
-*Kipp's Response:*
+**Kipp's Response:**
 
 Right, the zip files are NOT part of the directory structure.  My fault.  We need to distinguish in our discussion whether we are talking about the directory structure that the user sees at the download Web page or the directory structure for the distribution that gets zipped. The current strawman is modified to reflect README, LICENSE, AUTHORS.
-
 
 
 # Using nmake for Windows distributions
@@ -219,11 +219,9 @@ I attach the commonmakefile and the coinlibmakefile to illustrate building the l
 I am willing to maintain these files. 
 
 
-
 # Library Names
 
 In the Linux and cygwin lib directories we use common nameing such as libCbc.a.  In the windows library should we follow the same convention, i.e. libCbc.lib?
-
 
 # Comments on cross-platform builds
 
@@ -250,15 +248,14 @@ However, we should notify users that they cannot link to CYGWIN binaries unless 
 http://www.cmake.org/HTML/Index.html 
 
 
-
 ## Draft Authors Files
 
 The authors of the COIN modules can be found at the following URL's:
- * Cbc: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Cbc/AUTHORS
- * Cgl: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Cgl/AUTHORS
- * Clp: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Clp/AUTHORS
- * Coin: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Coin/AUTHORS
- * Osi: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Osi/AUTHORS
- * OsiClp: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Osi/OsiClp/AUTHORS
+* Cbc: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Cbc/AUTHORS
+* Cgl: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Cgl/AUTHORS
+* Clp: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Clp/AUTHORS
+* Coin: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Coin/AUTHORS
+* Osi: www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Osi/AUTHORS
+* [OsiClp](OsiClp): www.coin-or.org/cgi-bin/cvsweb.cgi/COIN/Osi/OsiClp/AUTHORS
 
 -- end of Draft Authors File --

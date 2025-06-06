@@ -1,8 +1,8 @@
+I propose to add to the [PMG](https://projects.coin-or.org/CoinTLC/attachment/wiki/MeetingNotes032707/contribproc.pdf?format=raw) some language making explicit that the document can be changed and establishing a procedure to do so.
 
- The perceived problem is that when people are dissatisfied with a process, that dissatisfaction is often aggravated when they perceive to have no recourse. Thus, documenting the process for _changing the process_ in the process itself preempts extreme dissatisfaction.
+The perceived problem is that when people are dissatisfied with a process, that dissatisfaction is often aggravated when they perceive to have no recourse. Thus, documenting the process for *changing the process* in the process itself preempts extreme dissatisfaction.
 
 The approach was to design a change process that was fair, unambiguous, and not too onerous. The specific language follows:
-
 
 ## Changes to This Document
 

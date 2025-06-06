@@ -1,42 +1,40 @@
+# TLC Meeting February 16, 2006
 
- The TLC met on 2/16/06 by teleconference. The meeting was called to order by the chair at 4:05 PM EST.
-
+The TLC met on 2/16/06 by teleconference. The meeting was called to order by the chair at 4:05 PM EST.
 
 ## Agenda
 
 1. Committee Reports
 
- * Committee on stable releases and versioning (StableReleases).
- * Committee on distribution of binaries (BinaryDistribution).
- * Committee on moving the repository to subversion (MoveToSubversion).
- * Submissions manager
+   * Committee on stable releases and versioning (StableReleases).
+   * Committee on distribution of binaries (BinaryDistribution).
+   * Committee on moving the repository to subversion (MoveToSubversion).
+   * Submissions manager
 
 2. Old Business
 
- * Decision-making procedures
+   * Decision-making procedures
 
 3. New Business
 
- * Moving grandfathered projects through the acceptance process
- * Trac sites
- * Project classification (See ProjectCategories)
- * Build system update
- * Procedures for bringing on new project managers
- * Procedures for Web site going down
- * Regular meeting schedule
-
+   * Moving grandfathered projects through the acceptance process
+   * Trac sites
+   * Project classification (See ProjectCategories)
+   * Build system update
+   * Procedures for bringing on new project managers
+   * Procedures for Web site going down
+   * Regular meeting schedule
 
 ## Notes
 
 In Attendance:
 
- * Laci Ladanyi
- * JP Fasano
- * Francois Margot
- * Kipp Martin
- * Ted Ralphs
- * Andreas Wächter
-
+* Laci Ladanyi
+* JP Fasano
+* Francois Margot
+* Kipp Martin
+* Ted Ralphs
+* Andreas Wächter
 
 ### Committee Reports
 
@@ -44,13 +42,11 @@ In Attendance:
 
 2. Committee on distribution of binaries (BinaryDistribution) now has a project page (http://projects.coin-or.org/CoinBinary) and is currently in the process of putting the finishing touches on the first collection of binary distributions. These will be posted to the Web site when they are ready. Other TLC members are asked to help out by downloading these and using them once they are ready.
 
-3. The committee on moving the repository to subversion (MoveToSubversion) announced that there is a tentative plan in place to leave the current directory structure in place, i.e., to allow codes to be checked out into a directory structure that looks basically like the current one. A point of controversy, about which there was extensive discussion was how to treat dependencies. Subversion has the ability to specify that a given project depends on a _particular version_ of another project, so that if project A is checked out, then a specified version of project B will also be checked out. However, this means that if projects A and B depend on two different versions of project C, then then proects A and B cannot coexist in a single source tree. There was a good deal of discussion as to whether this kind of dependency checking is a good thing or not. The committee will take the discussion under advisement and post a final recommendation for a directory structure to the committee page before the next meeting.
-
+3. The committee on moving the repository to subversion (MoveToSubversion) announced that there is a tentative plan in place to leave the current directory structure in place, i.e., to allow codes to be checked out into a directory structure that looks basically like the current one. A point of controversy, about which there was extensive discussion was how to treat dependencies. Subversion has the ability to specify that a given project depends on a *particular version* of another project, so that if project A is checked out, then a specified version of project B will also be checked out. However, this means that if projects A and B depend on two different versions of project C, then then proects A and B cannot coexist in a single source tree. There was a good deal of discussion as to whether this kind of dependency checking is a good thing or not. The committee will take the discussion under advisement and post a final recommendation for a directory structure to the committee page before the next meeting.
 
 ### Old Business
 
 1. Discussion of the decision-making procedures was tabled again.
-
 
 ### New Business
 

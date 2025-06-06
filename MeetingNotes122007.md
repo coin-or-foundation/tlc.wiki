@@ -1,21 +1,20 @@
+# TLC Meeting December 20, 2007
 
- The TLC met by teleconference on December 20, 2007 at 3:30 PM EST. 
-
+The TLC met by teleconference on December 20, 2007 at 3:30 PM EST. 
 
 ## Agenda
 
 1. Spring meeting time.
 
 2. Binary release issues
- * How to handle patches to third party code
- * How to package binaries
- * RPMs and .debs
- * Windows installer? 
+   * How to handle patches to third party code
+   * How to package binaries
+   * RPMs and .debs
+   * Windows installer? 
 
 3. Build tools issues
- * New release
- * Moving include files to include/coin
-
+   * New release
+   * Moving include files to include/coin
 
 ## Notes
 

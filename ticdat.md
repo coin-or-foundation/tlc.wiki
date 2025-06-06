@@ -1,9 +1,8 @@
-` <p style="text-align: right"><a href="https://projects.coin-or.org/CoinTLC/wiki/NewSubmissions"> back to new submissions</a></p>
-```
+
+<p style="text-align: right"><a href="https://projects.coin-or.org/CoinTLC/wiki/NewSubmissions"> back to new submissions</a></p>
 
 
 # Contribution Review Checklist for ticdat
-
 
 ## Next step
 
@@ -14,49 +13,46 @@ Are you still interested in listing ticdat under the COIN-OR aegis? Is
 there any way to do that without having to relocate my hosting? (I.e. just
 pass some checklists and then include it on your page)."
 
-2016-07-16: There is interest to keep the code in the Opalytics GitHub space and only mirror releases into the COIN-OR GitHub space.
+2016-07-16: There is interest to keep the code in the Opalytics [GitHub](GitHub) space and only mirror releases into the COIN-OR [GitHub](GitHub) space.
 
 Still required to get the process going:
 
- * Retrieve CSRO and DOL.
+* Retrieve CSRO and DOL.
 
 2016-12-11: Haven't heard from the submitter for several month and there seems to be have been little interest in having the project actually joining COIN-OR (the last suggestion was to manually mirroring when there is a new release). I'll therefore move this to the inactive submissions.
 
 
-
 ## General
 
- * Project Description: Ticdat is built to automate the "less sexy" work required for mixed-integer-programming in Python. Ticdat is equally at home feeding data into Python MIP API libraries such as those provided by cplex, gurobipy or pulp. It can also be used to facilitate development with other prescriptive analytics tools  (i.e. non linear solvers or constraint programming engines), so long as those tools have Python APIs.
- * Contributor: Peter Cacioppi
- * Contact Date: 29th September 2015
- * Handler: Stefan Vigerske
- * Reviewer: Stefan Vigerske and Peter Cacioppi
- * Sent instructions: could be
-
+* Project Description: Ticdat is built to automate the "less sexy" work required for mixed-integer-programming in Python. Ticdat is equally at home feeding data into Python MIP API libraries such as those provided by cplex, gurobipy or pulp. It can also be used to facilitate development with other prescriptive analytics tools  (i.e. non linear solvers or constraint programming engines), so long as those tools have Python APIs.
+* Contributor: Peter Cacioppi
+* Contact Date: 29th September 2015
+* Handler: Stefan Vigerske
+* Reviewer: Stefan Vigerske and Peter Cacioppi
+* Sent instructions: could be
 
 ## Legal
 
- * Received [CSRO](http://www.coin-or.org/contributions.html#submissions): (date)
- * Received [DOL](http://www.coin-or.org/contributions.html#submissions): (date)
- * OSI-approved license: BSD 2 Clause
-
+* Received [CSRO](http://www.coin-or.org/contributions.html#submissions): (date)
+* Received [DOL](http://www.coin-or.org/contributions.html#submissions): (date)
+* OSI-approved license: BSD 2 Clause
 
 ## Classification
 
- * Classified (Level 1-5): 4 or 5
-
+* Classified (Level 1-5): 4 or 5
 
 ## Code and Documentation
 
- * README/LICENSE files: (exists and reasonable) (date checked)
- * Project Roadmap ([ProjectCategories Level 1 only]): (exists and reasonable) (date checked)
- * AUTHORS/INSTALL files (Level 2 and above): (exists and reasonable) (date checked)
- * Code builds (Level 2 and above): (date checked)
- * Documentation (Level 3 and above): (exists and reasonable) (date checked)
- * Unit test (Level 4 and above): (has one and passed) (date checked)
- * Project binaries (Level 5): (exist and function properly) (date checked)
+* README/LICENSE files: (exists and reasonable) (date checked)
+* Project Roadmap ([Level 1 only](ProjectCategories)): (exists and reasonable) (date checked)
+* AUTHORS/INSTALL files (Level 2 and above): (exists and reasonable) (date checked)
+* Code builds (Level 2 and above): (date checked)
+* Documentation (Level 3 and above): (exists and reasonable) (date checked)
+* Unit test (Level 4 and above): (has one and passed) (date checked)
+* Project binaries (Level 5): (exist and function properly) (date checked)
 
 Assessment by Peter:
+
 ```
    - README/LICENSE files
    - I was going to use the BSD 2 Clause license. For README, I can just
@@ -88,43 +84,42 @@ compatibility reasons,
    - I assume not appropriate for a pure Python project.
 ```
 
-
 ## Accepted
 
- * (Yes/No): (date)
-
+* (Yes/No): (date)
 
 ## Establishing Project
 
- * PM named: (name) (date)
- * PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
-   * Legal issues
-   * Tracking contributions
-   * Responding to bugs
-   * Using SVN
-   * Using Trac
-   * Setting up a static Web page
-   * Standard practices (versioning and release, build procedures) 
- * Parameters for project creation mailed to submission manager:
+* PM named: (name) (date)
+* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
+  * Legal issues
+  * Tracking contributions
+  * Responding to bugs
+  * Using SVN
+  * Using Trac
+  * Setting up a static Web page
+  * Standard practices (versioning and release, build procedures) 
+* Parameters for project creation mailed to submission manager:
+
 ```
    # SVNPROJ  : the project's name in the SVN repository
    # PROJDESC : short project description
    # PM       : space separated list of project manager COIN-OR id's
    # PM_EMAIL : email address of the PM managing the mailing lists
 ```
- * PM subscribed to mailing list: (date)
- * Code imported: (date) 
- * PM given write access: (date)
- * Trac page set up: (date)
- * XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: (date)
- * Project listed on [projects list](http://www.coin-or.org/projects/) (howto following), with link to XML file: (date)
-   * Check out svn repo CoinWeb/projects.
-   * Read projects.csv into your favourite spreadsheet. Make the necessary modifications and write out a revise projects.csv. You could modify projects.csv with a text editor. Slightly painful.
-   * Run the command `project_list_short.pl projects.csv`. This'll produce two files, projects.html.new and coin-or-projects.xml.new. (You don't get to choose the output file names.)
-   * Copy (or move) projects.html.new to index.html.
-   * Copy (or move) coin-or-projects.xml.new to coin-or-projects.xml.
-   * Finally, commit the modified projects.csv, index.html, and coin-or-projects.xml. 
- * Project announcement: (date)
- * PM invited for full membership of COIN-OR (contact coin secretary): (date)
+* PM subscribed to mailing list: (date)
+* Code imported: (date) 
+* PM given write access: (date)
+* Trac page set up: (date)
+* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: (date)
+* Project listed on [projects list](http://www.coin-or.org/projects/) (howto following), with link to XML file: (date)
+  * Check out svn repo CoinWeb/projects.
+  * Read projects.csv into your favourite spreadsheet. Make the necessary modifications and write out a revise projects.csv. You could modify projects.csv with a text editor. Slightly painful.
+  * Run the command `project_list_short.pl projects.csv`. This'll produce two files, projects.html.new and coin-or-projects.xml.new. (You don't get to choose the output file names.)
+  * Copy (or move) projects.html.new to index.html.
+  * Copy (or move) coin-or-projects.xml.new to coin-or-projects.xml.
+  * Finally, commit the modified projects.csv, index.html, and coin-or-projects.xml. 
+* Project announcement: (date)
+* PM invited for full membership of COIN-OR (contact coin secretary): (date)
 
- * Moved this page to ArchivedChecklists: (date)
+* Moved this page to [ArchivedChecklists](ArchivedChecklists): (date)

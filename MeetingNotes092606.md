@@ -1,6 +1,6 @@
+# TLC Meeting September 26, 2006
 
- The TLC  met by teleconference on September 26, 2006 at 1:00 PM EST.  
-
+The TLC  met by teleconference on September 26, 2006 at 1:00 PM EST.  
 
 ## Agenda
 
@@ -15,7 +15,6 @@
 5. Dual licensing issues
 
 6. Creation of an umbrella project for COIN (see [docrepo.pdf](https://projects.coin-or.org/CoinTLC/attachment/wiki/MeetingNotes091206/docrepo.pdf))
-
 
 ## Notes
 

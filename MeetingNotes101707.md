@@ -1,20 +1,19 @@
+# TLC Meeting October 17, 2007
 
- The TLC will meet by teleconference on October 17, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
-
+The TLC will meet by teleconference on October 17, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
 
 ## Agenda
 
 1. General repository issues
- * RPMs
- * What do we want to tackle next?
+   * RPMs
+   * What do we want to tackle next?
 
 2. Issues with XML pages
- * Getting remaining pages up: inactive projects, unresponsive PMs, etc.
- * Automatic generation of stable version numbers?
- * Changing location of files: host at projects.coin-or.org?
+   * Getting remaining pages up: inactive projects, unresponsive PMs, etc.
+   * Automatic generation of stable version numbers?
+   * Changing location of files: host at projects.coin-or.org?
 
 3. BSP releases?
-
 
 ## Notes
 

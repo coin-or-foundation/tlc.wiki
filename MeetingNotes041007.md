@@ -1,6 +1,6 @@
+# TLC Meeting April 10, 2007
 
- The TLC met by teleconference on April 10, 2007 at 1:00 PM EDT. 
-
+The TLC met by teleconference on April 10, 2007 at 1:00 PM EDT. 
 
 ## Agenda
 
@@ -23,7 +23,6 @@
 9. Cross-cutting project management issues. Bug squashing party?
 
 10. Installation verification tests
-
 
 ## Notes
 

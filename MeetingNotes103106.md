@@ -1,6 +1,6 @@
+# TLC Meeting October 31, 2006
 
- The TLC met by teleconference on October 31, 2006 at 1:00 PM EST.  
-
+The TLC met by teleconference on October 31, 2006 at 1:00 PM EST.  
 
 ## Agenda
 
@@ -10,12 +10,11 @@
 
 3. Reminder of some outstanding action items:
 
- * Change name of directory for downloads from "Tarballs" to "Download".
- * Provide all archives in .zip formt.
- * Add "-src" to the end of archive names to distinguish from binary distribution (this one is new).
- * Remove daily archives from project directories that no longer request them.
- * Turn on redirection of www.coin-or.org/proj_name (remove static directory), move current static pages, and announce exitence of "html" directories.
-
+   * Change name of directory for downloads from "Tarballs" to "Download".
+   * Provide all archives in .zip formt.
+   * Add "-src" to the end of archive names to distinguish from binary distribution (this one is new).
+   * Remove daily archives from project directories that no longer request them.
+   * Turn on redirection of www.coin-or.org/proj_name (remove static directory), move current static pages, and announce exitence of "html" directories.
 
 ## Notes
 

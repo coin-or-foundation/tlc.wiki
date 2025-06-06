@@ -1,42 +1,41 @@
+# TLC Meeting October 3, 2007
 
- The TLC will meet by teleconference on October 3, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
-
+The TLC will meet by teleconference on October 3, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
 
 ## Agenda
 
 0. Pls encourage nominations/submissions to [CoinCup](http://www.coin-or.org/coinCup/coinCup07.html). Deadline: 10/31/07
 
 1. General repository and build issues
- * Amendments to ensure that only headers intended to be part of the public interface are installed.
- * ASL issues
- * MSVC++ version support
- * Type-punned pointer warnings
+   * Amendments to ensure that only headers intended to be part of the public interface are installed.
+   * ASL issues
+   * MSVC++ version support
+   * Type-punned pointer warnings
 
 2. Repository manager position
- * Elected or appointed?
- * Member of the TLC?
+   * Elected or appointed?
+   * Member of the TLC?
 
 3. INFORMS planning
- * User's meeting
- * Joint meeting with SLB?
- * TLC meeting
- * Elections?
+   * User's meeting
+   * Joint meeting with SLB?
+   * TLC meeting
+   * Elections?
 
 4. Issues with XML pages
- * Getting remaining pages up: inactive projects, unresponsive PMs, etc.
- * Umbrella projects: Is the mechanism what we want?
- * Automatic generation of stable version numbers?
- * Changing location of files: host at projects.coin-or.org?
+   * Getting remaining pages up: inactive projects, unresponsive PMs, etc.
+   * Umbrella projects: Is the mechanism what we want?
+   * Automatic generation of stable version numbers?
+   * Changing location of files: host at projects.coin-or.org?
 
 5. BSP releases?
 
 6. End date for project review?
 
 7. What's next?
- * Unit tests
- * CoinUtils an umbrella project?
- * Simple automated user/usage metrics (?)
-
+   * Unit tests
+   * CoinUtils an umbrella project?
+   * Simple automated user/usage metrics (?)
 
 ## Notes
 

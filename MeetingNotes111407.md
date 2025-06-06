@@ -1,6 +1,6 @@
+# TLC Meeting November 14, 2007
 
- The TLC met by teleconference on November 14, 2007 at 1:00 PM EST.  
-
+The TLC met by teleconference on November 14, 2007 at 1:00 PM EST.  
 
 ## Agenda
 
@@ -9,14 +9,14 @@
 0. Bcp release?
 
 1. Binary release issues
- * Should we try to pare down the number of headers being included?
- * How about an installation directory for documentation/READMEs, etc.?
- * RPMs
+   * Should we try to pare down the number of headers being included?
+   * How about an installation directory for documentation/READMEs, etc.?
+   * RPMs
    * Whether/where to include LICENSE/README files?
    * What about other documentation?
    * How do we ensure that the right files are distributed?
    * Should PMs actively approve the spec?
- * CoinAll
+   * CoinAll
    * What should/can we distribute?
    * What platforms?
    * Should this be coordinated with RPM releases? Same projects?
@@ -26,7 +26,6 @@
 3. Additions to CoinHelp.
 
 4. Add OS to Project List
-
 
 ## Notes
 

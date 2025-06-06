@@ -1,6 +1,6 @@
+# TLC Meeting December 5, 2006
 
- The TLC met by teleconference on December 5, 2006 at 12:00 PM EST.  
-
+The TLC met by teleconference on December 5, 2006 at 12:00 PM EST.  
 
 ## Agenda
 
@@ -24,7 +24,6 @@
 
 10. Goals for coming year
 
-
 ## Notes
 
 1. Ted Ralphs was re-elected as chair
@@ -35,9 +34,9 @@
 
 4. The placement of README, INSTALL, LICENSE, and AUTHOR files will be as follows:
 
- * For connected projects, the root directory will contain the full INSTALL file for the project, plus short README, LICENSE, and AUTHORS files stating something to the effect of "Please see the appropriate files in the accompanying subdirectories." The sull project README, INSTALL, and LICENSE files should appear in the root/"project_name" subdirectory, so that they will be included when the project is imported as an external into another project.
+   * For connected projects, the root directory will contain the full INSTALL file for the project, plus short README, LICENSE, and AUTHORS files stating something to the effect of "Please see the appropriate files in the accompanying subdirectories." The sull project README, INSTALL, and LICENSE files should appear in the root/"project_name" subdirectory, so that they will be included when the project is imported as an external into another project.
 
- * For stand-alone projects, the files should appear in the root directory. 
+   * For stand-alone projects, the files should appear in the root directory. 
 
 5. It was agreed that Andreas will try to convince the project managers of the connected projects to agree to let him re-run the autotools in their stable directories and commit updated configuration files whenever there is a substantial change in the build tools files, i.e., a change that would make projects that are not updated in compatible with projects that are updated.
 
@@ -51,11 +50,11 @@
 
 10. Goals for coming year
 
- * Updating PM guidelines and project submission guidelines.
- * Smoothing out the binary release procedures.
- * Producing a COIN RPM.  
- * Dealing with static project Web page issues.
- * Taking some time to make sure everything is working properly.
+   * Updating PM guidelines and project submission guidelines.
+   * Smoothing out the binary release procedures.
+   * Producing a COIN RPM.  
+   * Dealing with static project Web page issues.
+   * Taking some time to make sure everything is working properly.
 
 Respectfully submitted,
 

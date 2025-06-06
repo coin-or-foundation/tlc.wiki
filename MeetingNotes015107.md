@@ -1,6 +1,6 @@
+# TLC Meeting May 15, 2007
 
- The TLC met by teleconference on May 15, 2007 at 3:30 PM EDT. 
-
+The TLC met by teleconference on May 15, 2007 at 3:30 PM EDT. 
 
 ## Agenda
 
@@ -24,16 +24,15 @@
 
 10. Loose ends
 
-
 ## Notes
 
 1. The meeting time for summer will continue to be Tuesday at 1:00 PM EDT. The schedule of dates (trying to avoid conferences) will be:
- * May 29, 2007 ([wiki:MeetingNotes052907]).
- * June 12, 2007 ([wiki:MeetingNotes061207]).
- * July 3, 2007 ([wiki:MeetingNotes070307]).
- * July 17, 2007 ([wiki:MeetingNotes071707]).
- * August 7, 2007 ([wiki:MeetingNotes080707]).
- * August 21, 2007 ([wiki:MeetingNotes082107]). 
+   * May 29, 2007 ([MeetingNotes052907](MeetingNotes052907)).
+   * June 12, 2007 ([MeetingNotes061207](MeetingNotes061207)).
+   * July 3, 2007 ([MeetingNotes070307](MeetingNotes070307)).
+   * July 17, 2007 ([MeetingNotes071707](MeetingNotes071707)).
+   * August 7, 2007 ([MeetingNotes080707](MeetingNotes080707)).
+   * August 21, 2007 ([MeetingNotes082107](MeetingNotes082107)). 
 These meeting times have been entered into the [TLC Google Calendar](http://www.google.com/calendar/embed?src=j51l801fph42vgdid6a274p5uo%40group.calendar.google.com).
 
 2. There was a discussion of issues that have come up recently with respect to the build tools. There continue to be difficulties with projects getting out of sync because project managers do not always run the auto tools after a new version of the auto tools is released. It was decided that we will implement a script that will automatically run the auto tools on all relevant projects after a new version is released. Laci will work on this script. It remains to be decided whether this should be "opt out" or "opt in."
@@ -56,7 +55,7 @@ These meeting times have been entered into the [TLC Google Calendar](http://www.
 9. Laci will be asked to head up the effort to remove dependency of unit tests on large data sets, i.e. installation verification tests.
 
 10. Loose ends
- * Project management guidelines are still with the SLB. It was agreed that we should just go ahead and post them anyway. 
- * It was decided that we will switch to the mod-Python log-in as soon as possible.
+   * Project management guidelines are still with the SLB. It was agreed that we should just go ahead and post them anyway. 
+   * It was decided that we will switch to the mod-Python log-in as soon as possible.
 
 

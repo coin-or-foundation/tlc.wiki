@@ -1,6 +1,6 @@
+# TLC Meeting June 15, 2006
 
- The TLC met by teleconference on June 15, 2006. The meeting was called to order at 3:05 PM EST.  
-
+The TLC met by teleconference on June 15, 2006. The meeting was called to order at 3:05 PM EST.  
 
 ## Agenda
 
@@ -9,7 +9,6 @@
 2. Public announcement of cutover
 
 3. Final feedback on cutover
-
 
 ## Notes
 

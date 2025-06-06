@@ -1,8 +1,8 @@
+Here is the current status on the attempt to modularize the build process of COIN-OR projects.
 
- For previous discussions see the TLC maling list and the [wiki:MeetingNotes080309].
+For previous discussions see the TLC maling list and the [MeetingNotes080309](MeetingNotes080309).
 
-For documentation, see [https://projects.coin-or.org/BuildTools/wiki/pm-switch].
-
+For documentation, see [https://projects.coin-or.org/BuildTools/wiki/pm-switch](https://projects.coin-or.org/BuildTools/wiki/pm-switch).
 
 ## New macros in coin.m4
 
@@ -12,8 +12,7 @@ For documentation, see [https://projects.coin-or.org/BuildTools/wiki/pm-switch].
 - COIN_CHECK_PACKAGE_BLAS
 - COIN_CHECK_PACKAGE_LAPACK
 
-See also [https://projects.coin-or.org/BuildTools/browser/stable/0.6/coin.m4].
-
+See also [https://projects.coin-or.org/BuildTools/browser/stable/0.6/coin.m4](https://projects.coin-or.org/BuildTools/browser/stable/0.6/coin.m4).
 
 ## Changes to Installation Directories
 
@@ -47,9 +46,7 @@ Defaults for the above variables are:
 
 - <datadir> = <prefix>/share
 
-
 ## Testing notes
-
 
 #### Mac OS X
 
@@ -61,12 +58,11 @@ ADD_FFLAGS="-mmacosx-version-min=10.4"
 
 to the configure command. 
 
-
 #### Windows with Msys (no cygwin) and Microsoft cl compiler
 
 In order to use the new build system with msys/cl first go to
 
-[http://www.gtk.org/download-windows.html]
+[http://www.gtk.org/download-windows.html](http://www.gtk.org/download-windows.html)
 
 and download
 
@@ -83,8 +79,7 @@ set PKG_CONFIG_PATH=/usr/mingw/lib/pkgconfig/
 
 to msys\1.0\msys.bat
 
-See also [http://www.cccp-project.net/wiki/index.php?title=Installing_MSYS-MinGW#pkg-config]
-
+See also [http://www.cccp-project.net/wiki/index.php?title=Installing_MSYS-MinGW#pkg-config](http://www.cccp-project.net/wiki/index.php?title=Installing_MSYS-MinGW#pkg-config)
 
 #### Windows with Cygwin and Microsoft cl compiler
 

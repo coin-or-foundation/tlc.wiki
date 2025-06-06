@@ -1,6 +1,6 @@
+# TLC Meeting September 5, 2007
 
- The TLC will meet by teleconference on September 5, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
-
+The TLC will meet by teleconference on September 5, 2007 at 1:30 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
 
 ## Agenda
 
@@ -11,7 +11,6 @@
 3. Dual licensing discussion.
 
 4. What's next?
-
 
 ## Notes
 

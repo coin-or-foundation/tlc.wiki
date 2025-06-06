@@ -1,66 +1,62 @@
-
 # Archived Project Checklists
 
-
 ## Finished Submissions
- * [wiki:filterSD]
- * ApplicableInstances
- * [ABACUS](./Abacus)
- * [Bonmin](./Bonmin)
- * [CooprChecklist Coopr]
- * [Cgc](./GraphClasses)
- * [ADOL-C](./ADOLCChecklist)
- * [CouenneChecklist Couenne]
- * [MochaChecklist Mocha]
- * [PfuncChecklist Pfunc]
- * [AIMMSlinks](./AIMMSlinks)
- * [PuLP](./PuLPChecklist)
- * [DecompChecklist DIP]
- * [OboeChecklist Oboe]
- * [ROSE](./ROSE)
- * [CMPL](./CMPL)
- * [Creme](./Creme)
- * [DjinniChecklist Djinni]
- * [VrphChecklist VRPH]
- * [oBB](./oBB)
- * [wiki:MC++]
- * [wiki:qpOASES]
- * [wiki:PAVER]
- * [wiki:jMarkov]
- * [wiki:Rehearse]
- * [wiki:RBFOpt]
- * [wiki:jORLib]
- * [wiki:DisCO]
- * [wiki:SHOT]
- * [wiki:Gravity]
- * [CyLP](./CyLP) 
- * [YAOSIPB (Yet another python osi binding)](./YaposibChecklist)
- * [wiki:GiMPy]
- * [wiki:GrUMPy]
- * [wiki:MibS]
- * [wiki:SONNET]
- * [wiki:HiGHS]
- * [wiki:Python-MIP]
- * [wiki:MINOTAUR]
- * [wiki:prtpy]
- * [wiki:ClpSpreadsheetSolver]
-
+* [filterSD](filterSD)
+* [ApplicableInstances](ApplicableInstances)
+* [ABACUS](Abacus)
+* [Bonmin](Bonmin)
+* [Coopr](CooprChecklist)
+* [Cgc](GraphClasses)
+* [ADOL-C](ADOLCChecklist)
+* [Couenne](CouenneChecklist)
+* [Mocha](MochaChecklist)
+* [Pfunc](PfuncChecklist)
+* [AIMMSlinks](AIMMSlinks)
+* [PuLP](PuLPChecklist)
+* [DIP](DecompChecklist)
+* [Oboe](OboeChecklist)
+* [ROSE](ROSE)
+* [CMPL](CMPL)
+* [Creme](Creme)
+* [Djinni](DjinniChecklist)
+* [VRPH](VrphChecklist)
+* [oBB](oBB)
+* [MC++](MC++)
+* [qpOASES](qpOASES)
+* [PAVER](PAVER)
+* [jMarkov](jMarkov)
+* [Rehearse](Rehearse)
+* [RBFOpt](RBFOpt)
+* [jORLib](jORLib)
+* [DisCO](DisCO)
+* [SHOT](SHOT)
+* [Gravity](Gravity)
+* [CyLP](CyLP) 
+* [YAOSIPB (Yet another python osi binding)](YaposibChecklist)
+* [GiMPy](GiMPy)
+* [GrUMPy](GrUMPy)
+* [MibS](MibS)
+* [SONNET](SONNET)
+* [HiGHS](HiGHS)
+* [Python-MIP](Python-MIP)
+* [MINOTAUR](MINOTAUR)
+* [prtpy](prtpy)
+* [ClpSpreadsheetSolver](ClpSpreadsheetSolver)
 
 ## Inactive Submissions
- * [KshortestPath k shortest paths solver]
- * [ParadisEO](./ParadisEO)
- * [Pyomo](./Pyomo) (Replaced by [wiki:Coopr]).
- * [wiki:MSFLinks]
- * [AmplFunctions AMPL User Defined Functions]
- * [BAK (Branch-and-bound Analysis Kit)](./BAK)
- * [STOP](./STOP)
- * [wiki:RIMA]
- * [wiki:ticdat]
- * [wiki:QAPsolver]
-
+* [k shortest paths solver](KshortestPath)
+* [ParadisEO](ParadisEO)
+* [Pyomo](Pyomo) (Replaced by [Coopr Coopr]).
+* [MSFLinks](MSFLinks)
+* [AMPL User Defined Functions](AmplFunctions)
+* [BAK (Branch-and-bound Analysis Kit)](BAK)
+* [STOP](STOP)
+* [RIMA](RIMA)
+* [ticdat](ticdat)
+* [QAPsolver](QAPsolver)
 
 ## Rejected Submissions
- * [wiki:TSPLPSolver]
- * [wiki:Rubberband]
- * [wiki:OMLT]
+* [TSPLPSolver](TSPLPSolver)
+* [Rubberband](Rubberband)
+* [OMLT](OMLT)
 

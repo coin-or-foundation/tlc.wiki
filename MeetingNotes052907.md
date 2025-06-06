@@ -1,12 +1,12 @@
+# TLC Meeting May 29, 2007
 
- The TLC met by teleconference on May 29, 2007 at 1:00 PM EDT. 
-
+The TLC met by teleconference on May 29, 2007 at 1:00 PM EDT. 
 
 ## Agenda
 
 1. Merging development branches into trunk.
- * Another CoinUtils release?
- * New stable version for Clp/Cbc?
+   * Another CoinUtils release?
+   * New stable version for Clp/Cbc?
 
 2. Implementing auto-generated project pages.
 
@@ -16,10 +16,9 @@
 
 5. Installation verification tests.
 
-
 ## Notes
 
-1. The general issue of getting rid of the development branches of various projects and trying to standardize on trunk as the main development branch was discussed. It was agreed to make a move in this direction and to try as best as possible to keep trunk versions depending on other trunk version and stable versions depending on other stable versions. Due to the recent merger of the CoinUtils development branch into its trunk, things are currently a bit out of sync. We will make some effort over the next few weeks to fix this, starting with another stable release of the CoinUtils and the movement of the Clp/Cbc development branches into trunk, if possible.
+1. The general issue of getting rid of the development branches of various projects and trying to standardize on trunk as the main development branch was discussed. It was agreed to make a move in this direction and to try as best as possible to keep trunk versions depending on other trunk version and stable versions depending on other stable versions. Due to the recent merger of the [CoinUtils](CoinUtils) development branch into its trunk, things are currently a bit out of sync. We will make some effort over the next few weeks to fix this, starting with another stable release of the [CoinUtils](CoinUtils) and the movement of the Clp/Cbc development branches into trunk, if possible.
 
 2. There was a discussion regarding what would be the best method of implementing the auto-generated project pages. Kipp Martin suggested XML combined with an XSLT template. All agreed this was a good solution. He will take a stab at implementing it.
 

@@ -1,6 +1,6 @@
+# Notes on Possible Improvements to the COIN-OR Build System
 
- We are currently in the lidst of redesigning the core COIN build system. Comments on this page are largely out of date.
-
+We are currently in the lidst of redesigning the core COIN build system. Comments on this page are largely out of date.
 
 # Kipp's Comments
 
@@ -15,7 +15,7 @@ the makefiles should conform in calling {\tt Makefile.lib} when generating the l
 
 3. The makefiles should be as platform/compiler independent as possible. This will not be easy,  however, I think this can be achieved to a high degree. To illustrate, I am attaching a document that describes how I modified the current makefile system so that it can be used to build various COIN projects using the Microsoft Visual Studio .NET compiler. It does not interfere with the current build system. I have used the same set of makefiles to build under both Windows and Mac OS X. If we start from scratch, we can do something far more elegant than what I have. I also attach a zip of the relevant makefiles and scripts.
 
- = Ted's Comments =
+   = Ted's Comments =
 
 1. Get rid of CoinLibsDefined mecahnism for determining which COIN libraries are installed. It's easy enough to detect the presence of a directory to see whether a certain project has been downloaded. Currently, the Smi unitTest won't compile out of the box unless Makefile.location is modified. It seems silly that when calling make from the Smi directory, we can't detect that Smi is installed.
 

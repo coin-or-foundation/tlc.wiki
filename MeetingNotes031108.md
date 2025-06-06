@@ -1,13 +1,12 @@
+# TLC Meeting March 12, 2008
 
- The TLC met by teleconference on March 12, 2008 at 1:30 PM EST. 
-
+The TLC met by teleconference on March 12, 2008 at 1:30 PM EST. 
 
 ## Agenda
 
- 1. Follow-up on cross-compilation issues.
- 1. Releases
- 1. Submissions
-
+1. Follow-up on cross-compilation issues.
+2. Releases
+3. Submissions
 
 ## Notes
 

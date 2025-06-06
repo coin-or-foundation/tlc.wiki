@@ -1,6 +1,6 @@
+# TLC Meeting May 11, 2006
 
- The TLC met by teleconference May 11, 2006. The meeting time was called to order 4:04 PM EST. 
-
+The TLC met by teleconference May 11, 2006. The meeting time was called to order 4:04 PM EST. 
 
 ## Agenda
 
@@ -9,7 +9,6 @@
 2. Move to subversion and GNU autotools.
 
 3. Project submission process
-
 
 ## Notes
 

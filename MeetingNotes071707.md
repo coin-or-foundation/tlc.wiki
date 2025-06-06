@@ -1,6 +1,6 @@
+# TLC Meeting July 16, 2007
 
- The TLC met by teleconference on July 16, 2007 at 1:00 PM EDT. 
-
+The TLC met by teleconference on July 16, 2007 at 1:00 PM EDT. 
 
 ## Agenda
 
@@ -11,7 +11,6 @@
 3. Scripts for automatically running build tools
 
 4. Updates on project versions and releases
-
 
 ## Notes
 

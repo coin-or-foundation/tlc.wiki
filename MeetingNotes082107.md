@@ -1,16 +1,16 @@
+# TLC Meeting August 21, 2007
 
- The TLC will meet by teleconference on August 21, 2007 at 1:00 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
-
+The TLC will meet by teleconference on August 21, 2007 at 1:00 PM EDT. To join the teleconference, call 877-421-0038 and use passcode 2646852 (COINTLC). 
 
 ## Agenda
 
-1. Encouraging PMs to release new stable versions and releases from BugSquashingParty changes (stable release of CoinAll?)
+1. Encouraging PMs to release new stable versions and releases from [BugSquashingParty](BugSquashingParty) changes (stable release of CoinAll?)
 
 2. Getting back to project review process (LegacyProjects)
 
 3. Proposed CoinTest project
- * Getting PMs to sign on
- * Standardizing unit tests
+   * Getting PMs to sign on
+   * Standardizing unit tests
  
 4. MSVisualStudio project e-mail to PMs
 
@@ -19,7 +19,6 @@
 6. New binary distribution (JP would like to discuss briefly).
 
 7. Meeting time for fall: Wednesdays at 1:30?
-
 
 ## Notes
 

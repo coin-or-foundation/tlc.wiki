@@ -1,13 +1,13 @@
+# TLC Meeting September 19, 2007
 
- The TLC met by teleconference on September 19, 2007 at 1:30 PM EDT.  
-
+The TLC met by teleconference on September 19, 2007 at 1:30 PM EDT.  
 
 ## Agenda
 
 1. Issues with XML pages
- * Umbrella projects?
- * Automatic generation of version numbers?
- * Changing location of files: host at projects.coin-or.org?
+   * Umbrella projects?
+   * Automatic generation of version numbers?
+   * Changing location of files: host at projects.coin-or.org?
 
 2. Revisiting mailing list issues
 
@@ -22,17 +22,16 @@
 7. Status of project submission
 
 8. Election
- * Recruiting repository manager?
- * Additions to TLC?
+   * Recruiting repository manager?
+   * Additions to TLC?
 
 9. Server upgrades
 
 10. What's next?
- * Lingering issues from BSP
- * Unit tests
- * CoinUtils an umbrella project?
- * simple automated user/usage metrics (?)
-
+   * Lingering issues from BSP
+   * Unit tests
+   * CoinUtils an umbrella project?
+   * simple automated user/usage metrics (?)
 
 ## Notes
 

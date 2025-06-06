@@ -1,7 +1,8 @@
 Please check if a release has been made from the latest stable which includes the BSP fixes.
 
-|Project|Release?|
+|       |        |
 |-------|--------|
+|Project|Release?|
 | | |
 |Alps | done (1.0.3 after the bugfix) |
 |Bcp | done (1.2.0) |

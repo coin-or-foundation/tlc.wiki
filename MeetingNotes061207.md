@@ -1,12 +1,12 @@
+# TLC Meeting June 12, 2007
 
- The TLC met by teleconference on June 12, 2007 at 1:00 PM EDT. 
-
+The TLC met by teleconference on June 12, 2007 at 1:00 PM EDT. 
 
 ## Agenda
 
 1. Implementing auto-generated project pages
- * Uploading XML files to project directories
- * Notifying PMs to fill them out
+   * Uploading XML files to project directories
+   * Notifying PMs to fill them out
 
 2. Starting up the project review process.
 
@@ -18,13 +18,12 @@
 
 6. Installation verification tests.
 
-
 ## Notes
 
 1. Kipp has generated an XML file template and an accompanying OSLT file such that each project manager can now edit just the XML template and upload. When the XML file is opened in a user's browser in the presence of the OSLT file, the HTML will be generated on the fly by the browser. This seems to be the perfect solution to allow project manager to edit the content on the "auto-generated" project information page. The steps to get everything implemented are:
- * Ted will generate an fully-commented XML template and an accompanying wiki page explaining to project managers what to do.
- * The template will be added to each project's `conf/` directory and the project managers instructed to edit it.
- * Laci will create a post-commit script to copy the files over to the COIN Web server in the proper location. He will also install the OSTL file.
+   * Ted will generate an fully-commented XML template and an accompanying wiki page explaining to project managers what to do.
+   * The template will be added to each project's `conf/` directory and the project managers instructed to edit it.
+   * Laci will create a post-commit script to copy the files over to the COIN Web server in the proper location. He will also install the OSTL file.
 
 2. With the auto-generation of project pages almost implemented, it is time to get back to project review. Everyone was reminded to check the project review page and take care of their assigned projects.
 

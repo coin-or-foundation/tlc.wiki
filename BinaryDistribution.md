@@ -1,18 +1,17 @@
+# Committee on Distributing Binaries
 
- Committee Members:
- * Kipp Martin
- * Ted Ralphs
- * JP Fasano
+Committee Members:
+* Kipp Martin
+* Ted Ralphs
+* JP Fasano
 
 This page has now been superceded by the Trac page for the newly constituted [Coin Binary Distribution Project](http://projects.coin-or.org/CoinBinary). Please go there for up to date information.
 
-For results of unit testing, please see UnitTestResults.
-
+For results of unit testing, please see [UnitTestResults](UnitTestResults).
 
 # Strawman Proposal for a COIN-OR Binary Distribution Project
 
-Below is a strawman proposal for moving ahead with the binary distribution project. For an archive of notes and comments that relevant before we arrived at this final proposal, see BinaryDistributionNotes.
-
+Below is a strawman proposal for moving ahead with the binary distribution project. For an archive of notes and comments that relevant before we arrived at this final proposal, see [BinaryDistributionNotes](BinaryDistributionNotes).
 
 ## General Principles
   
@@ -24,25 +23,24 @@ platform. The project will initially be considered a development project.
 
 3. Supported platforms will initially consist of
 
- * Win32, cl (version 6)
- * Win32, cl (version 7)
- * Win32, cygwin-gcc (version ?)
- * Linux, gcc (version 3)
- * Linux, gcc (version 4)
+   * Win32, cl (version 6)
+   * Win32, cl (version 7)
+   * Win32, cygwin-gcc (version ?)
+   * Linux, gcc (version 3)
+   * Linux, gcc (version 4)
 
 In all cases, the architecture is ix86.
 
 3. All binaries will be distributed from the project Web page in
 a single compressed file named according to platform:
 
- * coin-win32-msvc6.zip
- * coin-win32-msvc7.zip
- * coin-win32-cygwin-gcc?.zip
- * coin-linux-i386-gcc3.zip
- * coin-linux-i386-gcc4.zip
+* coin-win32-msvc6.zip
+* coin-win32-msvc7.zip
+* coin-win32-cygwin-gcc?.zip
+* coin-linux-i386-gcc3.zip
+* coin-linux-i386-gcc4.zip
 
 4. The binaries (both libraries and executables) to be distributed will include all projects that comply with the requirements below, some of which may eventually be absorbed into the general project requirements. At a minimum, libCoin and any other libraries depended upon by an included library or executable must be part of any distribution. 
-
 
 ## Project Requirements
 
@@ -59,7 +57,6 @@ a single compressed file named according to platform:
 6. The project must conform to all current project publication requirements (i.e., have an AUTHORS, LICENSE, README file, etc.)
 
 7. The project must be released under the CPL.
-
 
 ## Publication Procedure (still in flux)
 
@@ -79,12 +76,12 @@ Windows w/ cl 7
 
 5. Final distribution will include
 
- * A bin directory containing executables that compile from libraries that pass unit tests.
- * A lib directory containing libraries that pass unit test.
- * An include directory that contains the associated header files.
- * A README file containing information on how the distribution was built, what tests it passed, how to get the source code, etc.
- * A LICENSE file containing the license.
- * An AUTHORS file that is a concatenation of all individual project AUTHORS files.
+   * A bin directory containing executables that compile from libraries that pass unit tests.
+   * A lib directory containing libraries that pass unit test.
+   * An include directory that contains the associated header files.
+   * A README file containing information on how the distribution was built, what tests it passed, how to get the source code, etc.
+   * A LICENSE file containing the license.
+   * An AUTHORS file that is a concatenation of all individual project AUTHORS files.
 
 Files will be zipped and/or tarred and posted to the project page once deadline has passed.
 

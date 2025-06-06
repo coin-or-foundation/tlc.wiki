@@ -1,1 +1,1 @@
-** Please change "submission coordinator" to "submission handler" in http://www.coin-or.org/management/forms/contribproc.pdf
+* Please change "submission coordinator" to "submission handler" in http://www.coin-or.org/management/forms/contribproc.pdf
