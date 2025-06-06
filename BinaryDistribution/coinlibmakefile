@@ -1,0 +1,20 @@
+include commonmakefile
+
+
+
+
+#
+# Compile the files
+# suffix rules  
+{$(COIN_SOURCE)}.cpp{$(OBJECT_FILES)}.obj: 
+    cl  -Fo$(OBJECT_FILES)/  $(COIN_INCLUDES)  $(CFLAGS) $<
+#
+#
+#Build the COIN static library
+$(COIN_LIBS)/libCoin.lib :  $(OBJECT_FILES)/*.obj
+   lib -OUT:$(COIN_LIBS)/libCoin.lib   $(OBJECT_FILES)/*.obj
+   
+  
+clean:
+	del  $(OBJECT_FILES)\*.obj
+   

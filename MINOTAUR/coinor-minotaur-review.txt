@@ -1,0 +1,35 @@
+- Is the contribution of use for Operations Research professionals or students?
+
+  Yes. It is a MINLP/MIQCP solver toolbox.
+
+- Is the project’s goal to build or otherwise support the development or use of O.R. software?
+
+  Yes.
+
+- For software projects, is the project a development project or a production project?
+
+  Production project.
+
+- Does the code build and install without error when the installation procedures described in the INSTALL file are followed?
+
+  No INSTALL file, but following instructions from https://minotaur-solver.github.io/ works.
+
+- Is some form of a unitTest documented?
+
+  No.
+
+- Does the unitTest run and indicate success?
+
+  I found that "make utest" seems to do some tests.
+  They run and indicate success.
+
+- Is there a simple methodology for adding tests in the future?
+
+  Yes. Looks like one adds test sources in to src/testing.
+
+- Does the submission include the AUTHORS, INSTALL, README, and COPYING or LICENSE files?
+
+  - No AUTHORS, but CONTRIBUTORS.
+  - No INSTALL, but instructions on https://minotaur-solver.github.io/.
+  - No README, but README.md.
+  - LICENSE file is present

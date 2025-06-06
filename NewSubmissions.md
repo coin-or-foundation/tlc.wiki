@@ -1,0 +1,10 @@
+
+ To create a new submission copy and paste from the SubmissionTemplate page. 
+Then create a link to it in the list below.
+
+After submissions are completed you can find them at the ArchivedChecklists page.
+
+
+## Currently pending submissions
+
+[cuOPT](./cuOPT)
