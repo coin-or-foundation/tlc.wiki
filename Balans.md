@@ -40,8 +40,8 @@
 
 ## Establishing Project
 
-* PM named: (name) (date)
-* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
+* PM named: Serdar Kadioglu (@skadio) (2026-01-05)
+* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): yes (2026-01-03)
   * Legal issues
   * Tracking contributions
   * Responding to bugs
