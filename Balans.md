@@ -1,4 +1,4 @@
-# Contribution Review Checklist for Project Name
+# Contribution Review Checklist for Balans
 
 ## Next step
 
