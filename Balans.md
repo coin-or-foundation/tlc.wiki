@@ -26,17 +26,17 @@
 
 ## Code and Documentation
 
-* README/LICENSE files: yes (2026-01-03)
-* Project Roadmap ([Level 1 only](ProjectCategories)): -- (2026-01-03)
-* AUTHORS/INSTALL files (Level 2 and above): CODEOWNERS and INSTALL (2026-01-03)
-* Code builds (Level 2 and above): yes (2026-01-03)
-* Documentation (Level 3 and above): README and paper (2026-01-03)
-* Unit test (Level 4 and above): yes (2026-01-03)
-* Project binaries (Level 5): yes (2026-01-03)
+* README/LICENSE files: yes (2026-01-05)
+* Project Roadmap ([Level 1 only](ProjectCategories)): -- (2026-01-05)
+* AUTHORS/INSTALL files (Level 2 and above): CODEOWNERS and INSTALL (2026-01-05)
+* Code builds (Level 2 and above): yes (2026-01-05)
+* Documentation (Level 3 and above): README and paper (2026-01-05)
+* Unit test (Level 4 and above): yes (2026-01-05)
+* Project binaries (Level 5): yes (2026-01-05)
 
 ## Accepted
 
-* (Yes/No): Yes (2026-01-03)
+* (Yes/No): Yes (2026-01-05)
 
 ## Establishing Project
 
