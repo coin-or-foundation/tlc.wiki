@@ -3,7 +3,7 @@
 ## Next step
 
 * Date of last action: 2026-01-05
-* what's next in the process: establishing project
+* what's next in the process: project announcement
 
 ## General
 
@@ -57,13 +57,13 @@
    # PM       : space separated list of project manager COIN-OR id's
    # PM_EMAIL : email address of the PM managing the mailing lists
 ```
-* PM subscribed to mailing list: (date)
-* Code imported: (date)
+* PM subscribed to mailing list: no (2026-01-05)
+* Code imported: coin-or/balans (2026-01-05)
   * To move a project to the COIN-OR space at [GitHub](GitHub), first make the current owner a member of the COIN-OR organization (https://github.com/orgs/coin-or/people). Next, temporarily enable "Repository Creation" permissions at https://github.com/organizations/coin-or/settings/member_privileges
-* PM given write access: (date)
-* Trac page set up: (date)
-* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: (date)
-* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): (date) 
+* PM given write access: admin access (2026-01-05)
+* Trac page set up: no (2026-01-05)
+* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: no, waiting for Matt to auto-generate this (2026-01-05)
+* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no, waiting for Matt to auto-generate this (2026-01-05)
 
 * Project announcement: (date)
 * PM invited for full membership of COIN-OR (contact coin secretary): (date)
