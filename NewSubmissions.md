@@ -8,4 +8,3 @@ After submissions are completed you can find them at the [ArchivedChecklists](Ar
 ## Currently pending submissions
 
 - [cuOPT](cuOPT)
-- [Balans](Balans)

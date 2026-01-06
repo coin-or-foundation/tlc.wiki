@@ -42,6 +42,7 @@
 * [MINOTAUR](MINOTAUR)
 * [prtpy](prtpy)
 * [ClpSpreadsheetSolver](ClpSpreadsheetSolver)
+* [Balans](Balans)
 
 ## Inactive Submissions
 * [k shortest paths solver](KshortestPath)

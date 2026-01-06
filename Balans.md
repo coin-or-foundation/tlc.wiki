@@ -68,5 +68,5 @@
 * Project announcement: suggested PM to do this (2026-01-06)
 * PM invited for full membership of COIN-OR (contact coin secretary): notified secretary (2026-01-06)
 
-* Moved this page to [ArchivedChecklists](ArchivedChecklists): (date)
+* Moved this page to [ArchivedChecklists](ArchivedChecklists): yes (2026-01-06)
 
