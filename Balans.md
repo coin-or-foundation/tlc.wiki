@@ -2,8 +2,7 @@
 
 ## Next step
 
-* Date of last action: 2026-01-05
-* what's next in the process: project announcement
+* Date of last action: 2026-02-27
 
 ## General
 
@@ -65,7 +64,7 @@
 * XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: no, waiting for Matt to auto-generate this (2026-01-05)
 * Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no, waiting for Matt to auto-generate this (2026-01-05)
 
-* Project announcement: suggested PM to do this (2026-01-06)
+* Project announcement: yes (2026-02-26)
 * PM invited for full membership of COIN-OR (contact coin secretary): notified secretary (2026-01-06)
 
 * Moved this page to [ArchivedChecklists](ArchivedChecklists): yes (2026-01-06)
