@@ -20,8 +20,8 @@
 
 ## Legal
 
-* Received [CSRO](http://www.coin-or.org/contributions.html#submissions): (date)
-* Received [DOL](http://www.coin-or.org/contributions.html#submissions): (date)
+* Received [CSRO](https://www.coin-or.org/contributing/code/): (date)
+* Received [DOL](https://www.coin-or.org/contributing/code/): (date)
 * OSI-approved license: (license type)
 
 ## Classification
