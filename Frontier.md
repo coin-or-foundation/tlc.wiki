@@ -1,7 +1,25 @@
 
 # Contribution Review Checklist for Frontier
 
-https://github.com/cafzal/frontier
+Contributor wrote:
+> I'd like to submit a new project for inclusion in the COIN-OR repository:
+> Frontier (https://github.com/cafzal/frontier), an open-source engine that
+> makes multi-objective optimization usable through AI agents.
+>
+> Frontier is a Python MCP (Model Context Protocol) server over a
+> multi-objective core: model building, NSGA-II/III solves (via pymoo), and
+> an exact audit layer that certifies heuristic frontiers against HiGHS (CPU)
+> or NVIDIA cuOpt (GPU) on supported problem shapes, including solver-exact
+> sensitivity from duals. It is an interface project in spirit: PuLP made
+> solvers usable from Python; Frontier makes them usable by agents, so
+> practitioners can model, solve, and interrogate tradeoffs in plain
+> language. With cuOpt and HiGHS both now mirrored at COIN-OR, it would give
+> the repository a front door for the agent workflows now arriving in
+> optimization practice. I noticed the collection currently lists no
+> multi-objective or agent-interface project.
+> [...]
+> Some of the thinking behind the project is written up here:
+> https://camafzal.substack.com/p/making-optimization-accessible-ai
 
 ## Next step
 
