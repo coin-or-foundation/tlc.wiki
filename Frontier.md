@@ -91,7 +91,7 @@ Contributor wrote:
 * Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no (2026-07-08)
 
 * Project announcement: (date)
-* PM invited for full membership of COIN-OR (contact coin secretary): (date)
+* PM invited for full membership of COIN-OR (contact coin secretary): mailed secretary (2026-07-08)
 
 * Moved this page to [ArchivedChecklists](ArchivedChecklists): (date)
 
