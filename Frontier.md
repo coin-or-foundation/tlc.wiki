@@ -21,10 +21,16 @@ Contributor wrote:
 > Some of the thinking behind the project is written up here:
 > https://camafzal.substack.com/p/making-optimization-accessible-ai
 
+> On moving vs. mirroring: I'd prefer to keep the canonical repository in my
+> own namespace and have COIN-OR mirror it, the way cuOpt and HiGHS are set
+> up. I'll keep developing in github.com/cafzal/frontier and am glad to have
+> it mirrored and listed under coin-or; happy to be added to the coin-or
+> organization for that.
+
 ## Next step
 
-* 2026-06-29: created checklist
-* what's next in the process: CSRO and DOL
+* 2026-07-07: received CSRO and DOL
+* what's next in the process: mirror project into coin-or space
 
 ## General
 
@@ -37,8 +43,8 @@ Contributor wrote:
 
 ## Legal
 
-* Received [CSRO](https://www.coin-or.org/contributing/code/): (date)
-* Received [DOL](https://www.coin-or.org/contributing/code/): (date)
+* Received [CSRO](https://www.coin-or.org/contributing/code/): yes (2026-07-07)
+* Received [DOL](https://www.coin-or.org/contributing/code/): yes (2026-07-07)
 * OSI-approved license: Apache 2.0
 
 ## Classification
@@ -57,12 +63,12 @@ Contributor wrote:
 
 ## Accepted
 
-* (Yes/No): (date)
+* Yes: 2026-07-08
 
 ## Establishing Project
 
-* PM named: (name) (date)
-* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
+* PM named: Cameron Afzal (2026-07-08)
+* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (2026-07-08)
   * Legal issues
   * Tracking contributions
   * Responding to bugs
@@ -78,7 +84,7 @@ Contributor wrote:
    # PM       : space separated list of project manager COIN-OR id's
    # PM_EMAIL : email address of the PM managing the mailing lists
 ```
-* PM subscribed to mailing list: (date)
+* PM subscribed to mailing list: no mailing list (2026-07-08)
 * Code imported: (date)
   * To move a project to the COIN-OR space at [GitHub](GitHub), first make the current owner a member of the COIN-OR organization (https://github.com/orgs/coin-or/people). Next, temporarily enable "Repository Creation" permissions at https://github.com/organizations/coin-or/settings/member_privileges
 * PM given write access: (date)
