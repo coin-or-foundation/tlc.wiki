@@ -29,8 +29,7 @@ Contributor wrote:
 
 ## Next step
 
-* 2026-07-07: received CSRO and DOL
-* what's next in the process: mirror project into coin-or space
+* what's next in the process: project announcement
 
 ## General
 
@@ -85,12 +84,11 @@ Contributor wrote:
    # PM_EMAIL : email address of the PM managing the mailing lists
 ```
 * PM subscribed to mailing list: no mailing list (2026-07-08)
-* Code imported: (date)
-  * To move a project to the COIN-OR space at [GitHub](GitHub), first make the current owner a member of the COIN-OR organization (https://github.com/orgs/coin-or/people). Next, temporarily enable "Repository Creation" permissions at https://github.com/organizations/coin-or/settings/member_privileges
-* PM given write access: (date)
-* Trac page set up: (date)
-* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: (date)
-* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): (date) 
+* Code imported: setup mirror (2026-07-08)
+* PM given write access: yes (2026-07-08)
+* Trac page set up: no (2026-07-08)
+* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: no (2026-07-08)
+* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no (2026-07-08)
 
 * Project announcement: (date)
 * PM invited for full membership of COIN-OR (contact coin secretary): (date)
