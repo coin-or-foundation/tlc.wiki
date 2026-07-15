@@ -43,6 +43,7 @@
 * [prtpy](prtpy)
 * [ClpSpreadsheetSolver](ClpSpreadsheetSolver)
 * [Balans](Balans)
+* [Frontier](Frontier)
 
 ## Inactive Submissions
 * [k shortest paths solver](KshortestPath)
