@@ -8,3 +8,9 @@ After submissions are completed you can find them at the [ArchivedChecklists](Ar
 ## Currently pending submissions
 
 - [cuOPT](cuOPT)
+- [cuPDLP-C](cuPDLP-C)
+- [PDHC](PDHC)
+- [PDHCG-CQP](PDHCG-CQP)
+- [HDSDP](HDSDP)
+- [cuLoRADS](cuLoRADS)
+- [SOLNP+](SOLNP)
