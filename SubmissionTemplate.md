@@ -1,7 +1,3 @@
-
-<p style="text-align: right"><a href="https://projects.coin-or.org/CoinTLC/wiki/NewSubmissions"> back to new submissions</a></p>
-
-
 # Contribution Review Checklist for Project Name
 
 ## Next step
