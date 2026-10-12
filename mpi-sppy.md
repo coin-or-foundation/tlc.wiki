@@ -2,8 +2,9 @@
 
 ## Next step
 
-* Date of last action: 2026-10-02
-* review
+* Date of last action: 2026-10-12
+* confirm that CSRO/DOL were sent
+* establish project
 
 ## General
 
@@ -11,28 +12,28 @@
 * Contributor: David L. Woodruff
 * Contact Date: 2026-10-01
 * Handler: Stefan Vigerske
-* Reviewer: (who)
+* Reviewer: Stefan Vigerske
 * Sent instructions: (date)
 
 ## Legal
 
 * Received [CSRO](https://www.coin-or.org/contributing/code/): (date)
 * Received [DOL](https://www.coin-or.org/contributing/code/): (date)
-* OSI-approved license: (license type)
+* OSI-approved license: yes (BSD-3-Clause)
 
 ## Classification
 
-* Classified (Level 1-5): (see ProjectCategories)
+* Classified (Level 1-5): 5
 
 ## Code and Documentation
 
-* README/LICENSE files: (exists and reasonable) (date checked)
-* Project Roadmap ([Level 1 only](ProjectCategories)): (exists and reasonable) (date checked)
-* AUTHORS/INSTALL files (Level 2 and above): (exists and reasonable) (date checked)
-* Code builds (Level 2 and above): (date checked)
-* Documentation (Level 3 and above): (exists and reasonable) (date checked)
-* Unit test (Level 4 and above): (has one and passed) (date checked)
-* Project binaries (Level 5): (exist and function properly) (date checked)
+* README/LICENSE files: exists and reasonable (2026-10-12)
+* Project Roadmap ([Level 1 only](ProjectCategories)): n/a (2026-10-12)
+* AUTHORS/INSTALL files (Level 2 and above): exists and reasonable (2026-10-12)
+* Code builds (Level 2 and above): pip install in venv worked (2026-10-12)
+* Documentation (Level 3 and above): https://mpi-sppy.readthedocs.io/en/latest/ (2026-10-12)
+* Unit test (Level 4 and above): mpirun -n 2 mpi-sppy-one-sided-test passed (2026-10-12)
+* Project binaries (Level 5): https://pypi.org/project/mpi-sppy/ (2026-10-12)
 
 ## Accepted
 
@@ -40,7 +41,13 @@
 
 ## Establishing Project
 
-* PM named: (name) (date)
+Submitter wrote:
+
+> We ask to remain hosted at github.com/Pyomo/mpi-sppy as a
+> remotely hosted COIN-OR project, since the development community and CI
+> are established there.
+
+* PM named: David L. Woodruff (UC Davis) (2026-10-12)
 * PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
   * Legal issues
   * Tracking contributions
