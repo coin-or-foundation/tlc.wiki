@@ -4,7 +4,7 @@
 
 * Date of last action: 2026-10-12
 * confirm that CSRO/DOL were sent
-* establish project
+* establish project (setup project mirror)
 
 ## General
 
