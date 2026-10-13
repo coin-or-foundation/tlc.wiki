@@ -3,7 +3,6 @@
 ## Next step
 
 * Date of last action: 2026-10-12
-* confirm that CSRO/DOL were sent
 * establish project (setup project mirror)
 
 ## General
@@ -17,8 +16,8 @@
 
 ## Legal
 
-* Received [CSRO](https://www.coin-or.org/contributing/code/): (date)
-* Received [DOL](https://www.coin-or.org/contributing/code/): (date)
+* Received [CSRO](https://www.coin-or.org/contributing/code/): yes (2026-10-13)
+* Received [DOL](https://www.coin-or.org/contributing/code/): yes (2026-10-13)
 * OSI-approved license: yes (BSD-3-Clause)
 
 ## Classification
@@ -37,7 +36,7 @@
 
 ## Accepted
 
-* (Yes/No): (date)
+* Yes: (2026-10-13)
 
 ## Establishing Project
 
