@@ -44,6 +44,7 @@
 * [ClpSpreadsheetSolver](ClpSpreadsheetSolver)
 * [Balans](Balans)
 * [Frontier](Frontier)
+- [mpi-sppy](mpi-sppy)
 
 ## Inactive Submissions
 * [k shortest paths solver](KshortestPath)

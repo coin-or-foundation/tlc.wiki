@@ -14,4 +14,3 @@ After submissions are completed you can find them at the [ArchivedChecklists](Ar
 - [HDSDP](HDSDP)
 - [cuLoRADS](cuLoRADS)
 - [SOLNP+](SOLNP)
-- [mpi-sppy](mpi-sppy)
