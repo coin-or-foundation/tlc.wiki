@@ -2,8 +2,8 @@
 
 ## Next step
 
-* Date of last action: 2026-10-12
-* establish project (setup project mirror)
+* Date of last action: 2026-10-14
+* project announcement
 
 ## General
 
@@ -12,7 +12,7 @@
 * Contact Date: 2026-10-01
 * Handler: Stefan Vigerske
 * Reviewer: Stefan Vigerske
-* Sent instructions: (date)
+* Sent instructions: no (2026-10-12)
 
 ## Legal
 
@@ -47,7 +47,7 @@ Submitter wrote:
 > are established there.
 
 * PM named: David L. Woodruff (UC Davis) (2026-10-12)
-* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): (date)
+* PM familiar with [Guidelines and Procedures for Project Management](http://www.coin-or.org/management/forms/contribproc.pdf): no, why? (2026-10-14)
   * Legal issues
   * Tracking contributions
   * Responding to bugs
@@ -63,16 +63,15 @@ Submitter wrote:
    # PM       : space separated list of project manager COIN-OR id's
    # PM_EMAIL : email address of the PM managing the mailing lists
 ```
-* PM subscribed to mailing list: (date)
-* Code imported: (date)
-  * To move a project to the COIN-OR space at [GitHub](GitHub), first make the current owner a member of the COIN-OR organization (https://github.com/orgs/coin-or/people). Next, temporarily enable "Repository Creation" permissions at https://github.com/organizations/coin-or/settings/member_privileges
-* PM given write access: (date)
-* Trac page set up: (date)
-* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: (date)
-* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): (date) 
+* PM subscribed to mailing list: no mailing list (2026-10-14)
+* Code imported: mirror setup at https://github.com/coin-or/mpi-sppy (2026-10-14)
+* PM given write access: yes (2026-10-13)
+* Trac page set up: no (2026-10-14)
+* XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: no (2026-10-14)
+* Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no (2026-10-14)
 
 * Project announcement: (date)
-* PM invited for full membership of COIN-OR (contact coin secretary): (date)
+* PM invited for full membership of COIN-OR (contact coin secretary): notified secretary (2026-10-14)
 
 * Moved this page to [ArchivedChecklists](ArchivedChecklists): (date)
 
