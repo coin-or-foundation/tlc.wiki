@@ -1,10 +1,5 @@
 # Contribution Review Checklist for Project mpi-sppy
 
-## Next step
-
-* Date of last action: 2026-10-14
-* project announcement
-
 ## General
 
 * Project Description: Python library for solving large scenario-based optimization problems under uncertainty on parallel hardware
@@ -70,7 +65,7 @@ Submitter wrote:
 * XML page (projDesc.xml, see documentation in the file itself, which can be copied and adapted from [here](https://projects.coin-or.org/svn/CoinWeb/trunk/projects/projDesc.xml)) set up: no (2026-10-14)
 * Project listed on [projects list](http://www.coin-or.org/projects/), with link to XML file, should happen [automatically](https://projects.coin-or.org/CoinWeb/browser/trunk/projects/project_README): no (2026-10-14)
 
-* Project announcement: requested PM to do this (2026-10-14)
+* Project announcement: published (2026-11-22)
 * PM invited for full membership of COIN-OR (contact coin secretary): notified secretary (2026-10-14)
 
 * Moved this page to [ArchivedChecklists](ArchivedChecklists): (2026-10-14)
